@@ -1,0 +1,10 @@
+path: C:/Users/Asus/Downloads/Material/dataset_final
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: hole
+  1: knot
+  2: stain

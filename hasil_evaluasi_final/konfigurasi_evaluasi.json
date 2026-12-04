@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-11-09T09:54:26.560131",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.2.0",
+  "opencv": "4.10.0",
+  "ultralytics": "8.4.164",
+  "models": {
+    "baseline": "C:\\Users\\Asus\\Downloads\\Material\\Yolov11n_baseline_best.pt",
+    "cbam": "C:\\Users\\Asus\\Downloads\\Material\\CBAM_best.pt"
+  },
+  "test_images": "C:\\Users\\Asus\\Downloads\\Material\\dataset_final\\images\\test",
+  "test_labels": "C:\\Users\\Asus\\Downloads\\Material\\dataset_final\\labels\\test",
+  "data_yaml": "C:\\Users\\Asus\\Downloads\\Material\\dataset_final\\data.yaml",
+  "class_names": [
+    "hole",
+    "knot",
+    "stain"
+  ],
+  "imgsz": 640,
+  "conf_ap": 0.001,
+  "conf_operasi": 0.25,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "tile": 640,
+  "overlap": 0.2,
+  "merge_iou": 0.5,
+  "merge_metric": "iou",
+  "bootstrap": 0,
+  "seed": 42,
+  "dataset_report": {
+    "jumlah_gambar": 90,
+    "jumlah_gambar_negatif": 0,
+    "jumlah_label_hilang": 0,
+    "jumlah_label_tanpa_gambar": 0,
+    "contoh_label_tanpa_gambar": [],
+    "jumlah_gt_per_kelas": {
+      "hole": 32,
+      "knot": 32,
+      "stain": 43
+    }
+  },
+  "catatan": "AP manual tidak otomatis identik Ultralytics; tiling saat inferensi, bukan training."
+}

@@ -1,0 +1,3 @@
+hole: train=70, test=30
+knot: train=70, test=30
+stain: train=70, test=30
